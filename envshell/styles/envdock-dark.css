@@ -1,0 +1,147 @@
+/* Modified for the independent Rafruwu EnvShell adaptation (2026). See repository NOTICE and CREDITS.md; original notices retained. */
+#env-dock {
+    border-radius: 19.2px;
+}
+
+#dock-box {
+    padding: 2px;
+	background-color: alpha(#000, 0.3);
+	box-shadow: inset 0 0 0 .5px alpha(#aaa, 0.4);
+	border: .5px solid alpha(#111, 0.4);
+	border-radius: 19.2px;
+}
+
+#dock-seperator-horizontal {
+    border-right: 1px solid alpha(#aaa, 0.5);
+}
+
+#dock-seperator-vertical {
+    border-bottom: 1px solid alpha(#aaa, 0.5);
+}
+
+.dock-app-button {
+    padding: 2px;
+    margin-left: 2px;
+    margin-right: 2px;
+    border-radius: 12px;
+}
+
+tooltip {
+    background-color: alpha(#000, 0.4);
+    border: 1px solid alpha(#aaa, 0.4);
+    border-radius: 5px;
+    padding: 10px;
+    color: #fff;
+}
+
+/* Rafruwu dock stage 1 */
+#env-dock {
+    background-color: transparent;
+}
+#dock-box {
+    background-color: alpha(#101820, 0.68);
+    border: 1px solid alpha(#edf5ff, 0.20);
+    border-radius: 20px;
+    box-shadow: inset 0 1px alpha(#ffffff, 0.07);
+    padding: 5px 8px;
+}
+#dock-box .dock-app-button {
+    background-color: transparent;
+    padding: 4px;
+    margin: 0 2px;
+    border: 0;
+    border-radius: 10px;
+    box-shadow: none;
+}
+#dock-box .dock-app-button:hover {
+    background-color: alpha(#ffffff, 0.12);
+}
+#dock-box .dock-app-button.active {
+    background-color: alpha(#ffffff, 0.07);
+}
+#dock-box #dock-seperator {
+    border-right: 1px solid alpha(#ffffff, 0.24);
+    margin: 4px 5px 4px 1px;
+    min-width: 1px;
+}
+
+/* Rafruwu dock glass v2 */
+#env-dock {
+    background-color: transparent;
+}
+#dock-box {
+    background-color: alpha(#18232f, 0.46);
+    border: 1px solid alpha(#e8f4ff, 0.23);
+    border-radius: 20px;
+    box-shadow: inset 0 1px 0 alpha(#ffffff, 0.13);
+    padding: 4px 8px 5px 8px;
+}
+#dock-box .dock-app-button {
+    background-color: transparent;
+    background-image: none;
+    border: 0;
+    box-shadow: none;
+    margin: 0;
+    padding: 0 3px 2px 3px;
+    min-width: 0;
+    min-height: 0;
+    outline-width: 0;
+}
+#dock-box .dock-app-button:hover,
+#dock-box .dock-app-button.active,
+#dock-box .dock-app-button:active {
+    background-color: transparent;
+    background-image: none;
+    box-shadow: none;
+}
+#dock-box #dock-seperator {
+    border-right: 1px solid alpha(#ffffff, 0.23);
+    margin: 18px 5px 5px 5px;
+    min-width: 1px;
+}
+
+/* Rafruwu dock polish v3 */
+#dock-box {
+    background-color: alpha(#172330, 0.30);
+    border: 1px solid alpha(#e8f4ff, 0.19);
+    box-shadow: inset 0 1px 0 alpha(#ffffff, 0.1);
+    padding: 3px 7px 3px 7px;
+}
+#dock-box .dock-app-button {
+    padding: 0 3px 1px 3px;
+}
+#dock-box #dock-seperator {
+    margin: 13px 4px 4px 4px;
+}
+menu.env-dock-context {
+    background-color: #202833;
+    background-image: none;
+    color: #ebf2fa;
+    border-radius: 11px;
+    border: 1px solid alpha(#e8f4ff, 0.19);
+    padding: 5px;
+}
+menu.env-dock-context menuitem {
+    background-image: none;
+    border-radius: 6px;
+    padding: 7px 12px;
+    min-width: 155px;
+}
+menu.env-dock-context menuitem:hover {
+    background-color: alpha(#91d9e8, 0.18);
+    color: #ffffff;
+}
+menu.env-dock-context menuitem:disabled {
+    color: alpha(#ebf2fa, 0.4);
+}
+menu.env-dock-context separator {
+    background-color: alpha(#e8f4ff, 0.13);
+    min-height: 1px;
+    margin: 3px 5px;
+}
+
+/* Rafruwu dock v4 */
+#dock-box .dock-app-button:drop(active) {
+    box-shadow: inset 0 -2px alpha(#91d9e8, 0.85);
+    border-radius: 8px;
+}

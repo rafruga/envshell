@@ -1,0 +1,205 @@
+/* Modified for the independent Rafruwu EnvShell adaptation (2026). See repository NOTICE and CREDITS.md; original notices retained. */
+/* EnvLight: neutral glass, consistent controls, separate result layouts. */
+#env-light {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+#env-light .env-light-surface {
+    background-color: alpha(#18191d, 0.88);
+    color: #f5f5f7;
+    border: 1px solid alpha(#fff, 0.19);
+    border-radius: 21px;
+    padding: 17px;
+    font-family: "Inter", "Adwaita Sans", sans-serif;
+    font-size: 13px;
+}
+#env-light .env-light-search {
+    color: #f6f6f7;
+    background: alpha(#fff, 0.065);
+    border: 1px solid alpha(#fff, 0.11);
+    border-radius: 13px;
+    min-height: 26px;
+    padding: 12px 14px;
+    box-shadow: none;
+    font-size: 20px;
+}
+#env-light .env-light-search:focus {
+    border-color: alpha(#fff, 0.28);
+    box-shadow: none;
+}
+#env-light .env-light-search image { color: alpha(#fff, 0.72); }
+#env-light .env-light-tabs {
+    background: alpha(#fff, 0.035);
+    border: 1px solid alpha(#fff, 0.055);
+    border-radius: 12px;
+    padding: 4px;
+}
+#env-light .env-light-tab {
+    color: alpha(#fff, 0.64);
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    min-height: 24px;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 500;
+    box-shadow: none;
+    text-shadow: none;
+}
+#env-light .env-light-tab:hover { color: #fff; background: alpha(#fff, 0.07); }
+#env-light .env-light-tab.active {
+    color: #fff;
+    font-weight: 600;
+    background: alpha(#fff, 0.13);
+    border-color: alpha(#fff, 0.09);
+}
+#env-light .env-light-scroll,
+#env-light .env-light-scroll viewport,
+#env-light .env-light-results,
+#env-light .env-light-grid {
+    background: transparent;
+    border: none;
+    color: #f5f5f7;
+}
+#env-light .env-light-row {
+    border: 1px solid transparent;
+    border-radius: 11px;
+    padding: 6px 11px;
+    color: #f4f4f5;
+    transition: background-color 100ms ease-out;
+}
+#env-light .env-light-row:hover,
+#env-light .env-light-wallpaper-tile:hover,
+#env-light .env-light-emoji-tile:hover { background: alpha(#fff, 0.07); }
+#env-light .env-light-row:selected,
+#env-light .env-light-wallpaper-tile:selected,
+#env-light .env-light-emoji-tile:selected {
+    background: alpha(#fff, 0.13);
+    border-color: alpha(#fff, 0.22);
+    color: #fff;
+}
+#env-light .env-light-title { font-size: 14px; font-weight: 600; color: #f4f4f6; }
+#env-light .env-light-description { font-size: 12px; color: alpha(#fff, 0.56); }
+#env-light .env-light-section {
+    font-size: 11px;
+    font-weight: 600;
+    color: alpha(#fff, 0.49);
+    padding: 8px 11px 4px;
+}
+#env-light .env-light-row-action {
+    font-size: 11px;
+    color: transparent;
+    padding: 3px 5px;
+}
+#env-light .env-light-row:selected .env-light-row-action,
+#env-light .env-light-row:hover .env-light-row-action { color: alpha(#fff, 0.68); }
+#env-light .env-light-status {
+    border-top: 1px solid alpha(#fff, 0.09);
+    font-size: 11px;
+    color: alpha(#fff, 0.59);
+    padding: 10px 2px 0;
+}
+#env-light .env-light-toolbar { padding: 0 2px; }
+#env-light .env-light-tool {
+    color: alpha(#fff, 0.84);
+    background: alpha(#fff, 0.065);
+    border: 1px solid alpha(#fff, 0.10);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 12px;
+    box-shadow: none;
+    text-shadow: none;
+}
+#env-light .env-light-tool:hover { background: alpha(#fff, 0.14); }
+#env-light .env-light-wallpaper-tile {
+    background: alpha(#fff, 0.025);
+    border: 1px solid alpha(#fff, 0.08);
+    border-radius: 11px;
+    padding: 9px;
+}
+#env-light .env-light-wallpaper-tile.current { border-color: alpha(#fff, 0.44); }
+#env-light .env-light-preview { background-color: alpha(#000, 0.28); border-radius: 6px; }
+#env-light .env-light-emoji-tile {
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 4px;
+    background: transparent;
+}
+#env-light .env-light-emoji {
+    font-family: "Noto Color Emoji", sans-serif;
+    font-size: 30px;
+}
+#env-light scrollbar,
+#env-noti-center scrollbar { background: transparent; }
+#env-light scrollbar slider,
+#env-noti-center scrollbar slider {
+    min-width: 5px;
+    border: none;
+    border-radius: 6px;
+    background: alpha(#fff, 0.24);
+}
+
+/* Stable single-line footer, independent of picker mode. */
+#env-light .env-light-footer {
+    border-top: 1px solid alpha(#fff, 0.09);
+    padding: 7px 0 0;
+}
+#env-light .env-light-status { border: none; padding: 0 2px; }
+#env-light .env-light-toolbar { padding: 0; }
+
+#env-session { background: transparent; border: none; box-shadow: none; }
+#env-session .session-surface {
+    background: alpha(#18191d, 0.90);
+    border: 1px solid alpha(#fff, 0.19);
+    border-radius: 21px;
+    padding: 20px;
+    color: #f4f4f6;
+    font-family: "Inter", "Adwaita Sans", sans-serif;
+}
+#env-session .session-title { font-size: 19px; font-weight: 600; }
+#env-session .session-description { color: alpha(#fff, 0.60); font-size: 12px; }
+#env-session .session-action {
+    background: alpha(#fff, 0.055);
+    color: #f4f4f6;
+    border: 1px solid alpha(#fff, 0.08);
+    border-radius: 11px;
+    padding: 11px 13px;
+    box-shadow: none;
+    text-shadow: none;
+    font-size: 14px;
+}
+#env-session .session-action:hover, #env-session .session-action:focus {
+    background: alpha(#fff, 0.13);
+    border-color: alpha(#fff, 0.2);
+}
+#env-session .session-danger { color: #ffb7b7; }
+#env-session .session-confirm {
+    background: alpha(#ad5151, 0.5);
+    color: #fff;
+    border: 1px solid alpha(#ffb7b7, 0.24);
+}
+#env-session .session-confirm:hover, #env-session .session-confirm:focus {
+    background: alpha(#ad5151, 0.76);
+}
+
+/* Compact persistent status-notifier icons. Full tray remains in Control Center. */
+#env-panel .env-tray-strip {
+    background: transparent;
+}
+#env-panel .env-tray-icon {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    color: #f4f4f6;
+    padding: 2px 3px;
+    min-width: 18px;
+    min-height: 18px;
+    box-shadow: none;
+    text-shadow: none;
+}
+#env-panel .env-tray-icon:hover,
+#env-panel .env-tray-icon:focus {
+    background: alpha(#fff, 0.10);
+    border-color: alpha(#fff, 0.10);
+}

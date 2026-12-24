@@ -1,0 +1,25 @@
+/* Modified for the independent Rafruwu EnvShell adaptation (2026). See repository NOTICE and CREDITS.md; original notices retained. */
+@import "./styles/_def.css";
+@import "./styles/_buttons.css";
+@import "./styles/_dropdown-dark.css";
+@import "./styles/_panel.css";
+@import "./styles/_power.css";
+@import "./styles/_time.css";
+@import "./styles/envpanel-dark-about.css";
+@import "./styles/envpanel-dark.css";
+
+@import "./styles/envdock-dark.css";
+
+@import "./styles/envlight-dark.css";
+
+@import "./styles/envnoti-dark.css";
+
+@import "./styles/envcontrolcenter-dark.css";
+
+@import "./styles/_switch.css";
+
+/* Unified shell palette — imported last, before personal style.css. */
+@import "./styles/envshell-tokens.css";
+@import "./styles/envshell-unified.css";
+@import "./styles/envshell-harmony.css";
+@import "./styles/envshell-finish.css";

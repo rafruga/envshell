@@ -1,0 +1,112 @@
+/* Modified for the independent Rafruwu EnvShell adaptation (2026). See repository NOTICE and CREDITS.md; original notices retained. */
+/* Common styles are imported by envshell.css. */
+
+#global-title-button label {
+	font-weight: 600;
+}
+
+#system-tray {
+	opacity: 1;
+	transition: opacity 50ms ease-in-out;
+}
+
+#system-tray.hidden {
+	opacity: 0;
+}
+
+menu {
+	background-color: alpha(#000, 0.3);
+	box-shadow: inset 0 0 0 1px alpha(#aaa, 0.4);
+	border: 1px solid alpha(#111, 0.4);
+	border-radius: .75rem;
+	padding: .5rem;
+}
+
+menu>menuitem {
+	background-color: transparent;
+	border-radius: 5px;
+	padding: 5px 10px;
+	margin: 1px 2px;
+	transition: all 0ms ease-in-out;
+}
+
+menu>menuitem>label {
+	font-size: 12px;
+	margin: 0px;
+	color: #fff;
+	font-weight: 400;
+}
+
+menu>menuitem:hover {
+	transition: all 20ms ease-in-out;
+	color: #222;
+	background-color: alpha(#2369ff, 1.0);
+}
+
+#envshell-osd {
+	opacity: 1;
+	margin: 5px;
+	background-color: alpha(#000, 0.3);
+	border: .5px solid alpha(#888, 0.4);
+	box-shadow: inset 0 0 200px 0 alpha(#111, 0.3);
+	border-radius: 12px;
+	padding: 1rem;
+	transition: opactiy 250ms ease-in-out;
+}
+
+/* Rafruwu panel polish v1.1: keep these selectors scoped to the panel/dropdowns. */
+#env-panel .button {
+    margin: 0 1px;
+    padding: 0 6px;
+    min-height: 0;
+    border-radius: 6px;
+    background: transparent;
+}
+#env-panel .button:hover,
+#env-panel .button.active {
+    background: alpha(#ffffff, 0.13);
+}
+#env-panel #global-title-button label {
+    font-family: "Adwaita Sans", "Noto Sans", sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+}
+#env-panel #global-menu-button-view label,
+#env-panel #global-menu-button-window label,
+#env-panel #global-menu-button-help label,
+#env-panel #date-time {
+    font-family: "Adwaita Sans", "Noto Sans", sans-serif;
+    font-size: 12px;
+    color: #f3f3f3;
+}
+#env-panel #date-time {
+    margin: 0 3px;
+    font-weight: 500;
+}
+#env-panel #envsh-button label {
+    font-family: "Adwaita Sans", "Noto Sans", sans-serif;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+    font-size: 16px;
+}
+#dropdown-options {
+    background-color: alpha(#242424, 0.84);
+    border: 1px solid alpha(#ffffff, 0.19);
+    border-radius: 14px;
+    box-shadow: inset 0 1px alpha(#ffffff, 0.10);
+    padding: 6px;
+}
+#dropdown-option {
+    border-radius: 8px;
+    min-height: 26px;
+    padding: 3px 10px;
+}
+#dropdown-option label {
+    font-family: "Adwaita Sans", "Noto Sans", sans-serif;
+    font-size: 12px;
+}
+#dropdown-option:hover {
+    background: alpha(#ffffff, 0.14);
+    color: #fff;
+}

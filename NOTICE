@@ -1,0 +1,27 @@
+EnvShell — Rafruwu edition
+Independent adaptation, release candidate 1.0 (2026)
+
+Original work: E3nviction/envshell
+https://github.com/E3nviction/envshell
+Reviewed base revision: fbecaa3d0575fc4a03071b842a693b303884c457
+
+The original source carries the Apache License, Version 2.0, retained in LICENSE.
+Modified upstream source files include an adaptation notice. Original copyright,
+license, attribution and other notices remain in force.
+
+Adaptation maintainer and local validation: Rafruwu.
+Development and documentation assistance: ChatGPT.
+
+The original project's acknowledgements include Hyprland, Fabric, and Axenide's
+dotfiles. See CREDITS.md for additional acknowledgements. External dependencies,
+plugins, fonts, icons and other assets retain their own terms. See the review
+in docs/release-1.0/THIRD-PARTY.md before distributing a combined release.
+
+No affiliation with or endorsement by the upstream projects or trademark owners
+is implied. The separate ReGreet-derived EnvGreeter experiment is not included.
+
+The Rafruwu edition combined work and its original contributions are distributed
+under GNU AGPL-3.0-only; see COPYING and LICENSE-POLICY.md. The Apache-2.0
+upstream LICENSE is preserved. Original SVG resources for this edition are
+credited in CREDITS.md and envshell/assets/README.md. The upstream Git history remains intact in the development repository; this source
+snapshot does not redistribute that history, old screenshots or artwork.

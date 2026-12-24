@@ -1,0 +1,25 @@
+/* EnvShell Glass v2.1 — shared GTK color tokens. Keep wallpaper-derived tint out. */
+@define-color es_ink #202124;
+@define-color es_popup rgba(30,31,34,0.53);
+@define-color es_dock rgba(30,31,34,0.36);
+@define-color es_panel rgba(32,33,36,0.32);
+@define-color es_border rgba(255,255,255,0.20);
+@define-color es_inner_border rgba(255,255,255,0.105);
+@define-color es_card rgba(255,255,255,0.085);
+@define-color es_hover rgba(255,255,255,0.12);
+@define-color es_selected rgba(255,255,255,0.18);
+@define-color es_text #f2f3f5;
+@define-color es_secondary rgba(242,243,245,0.88);
+@define-color es_muted rgba(242,243,245,0.72);
+@define-color es_accent #668cc2;
+@define-color es_accent_text #d4e4fa;
+@define-color es_danger #f4a7a7;
+@define-color es_menu rgba(30,31,34,0.70);
+@define-color es_notification rgba(30,31,34,0.60);
+@define-color es_settings rgba(30,31,34,0.72);
+@define-color es_reflection rgba(255,255,255,0.055);
+@define-color es_rim rgba(255,255,255,0.13);
+@define-color es_depth rgba(0,0,0,0.09);
+@define-color es_recess rgba(0,0,0,0.14);
+@define-color es_focus rgba(210,224,248,0.58);
+@define-color es_warning rgba(237,172,116,0.78);

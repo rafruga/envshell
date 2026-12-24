@@ -1,0 +1,112 @@
+/* EnvShell Harmony v1.0 — only type, symbolic controls and micro-motion.
+ * The glass palette, widget geometry, user CSS and compositor remain independent. */
+
+/* Shared typography for text nodes; private-use icon fallbacks remain available. */
+*:not(mark) {
+    font-family: "Adwaita Sans", "Noto Sans", "FontAwesome", "Fira Code Nerd Font", sans-serif;
+}
+#left-player-icon { font-family: "FontAwesome", "Fira Code Nerd Font"; }
+#dropdown-option-keybind {
+    font-family: "Adwaita Sans", "Noto Sans", "Fira Code Nerd Font", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+}
+#env-panel #global-title-button label { font-size: 12px; font-weight: 600; }
+#env-panel #global-menu-button-view label,
+#env-panel #global-menu-button-window label,
+#env-panel #global-menu-button-help label,
+#env-panel #date-time { font-size: 12px; font-weight: 400; }
+
+#dropdown-option #dropdown-option-label,
+menu > menuitem > label,
+menu.env-dock-context menuitem label,
+tooltip label { font-size: 13px; font-weight: 400; }
+
+#control-center-menu .cc-surface .cc-title { font-size: 12px; font-weight: 600; }
+#control-center-menu .cc-surface .cc-value { font-size: 12px; font-weight: 500; }
+#control-center-menu .cc-surface .cc-muted { font-size: 11px; font-weight: 400; }
+#control-center-menu .cc-surface .cc-calendar-heading { font-size: 15px; font-weight: 600; }
+#control-center-menu .cc-surface .cc-device-section { font-size: 11px; font-weight: 600; }
+
+#env-light .env-light-surface label,
+#env-session .session-surface label,
+#env-noti-center .env-noti-surface label,
+.env-toast label {
+    font-family: "Adwaita Sans", "Noto Sans", sans-serif;
+}
+#env-light .env-light-surface entry.env-light-search {
+    font-family: "Adwaita Sans", "Noto Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+#env-light .env-light-tab label { font-size: 12px; font-weight: 500; }
+#env-light .env-light-tab.active label { font-weight: 600; }
+#env-light .env-light-title { font-size: 14px; font-weight: 600; }
+#env-light .env-light-description { font-size: 12px; font-weight: 400; }
+#env-light .env-light-section { font-size: 11px; font-weight: 600; }
+#env-light .env-light-status,
+#env-light .env-light-row-action { font-size: 11px; }
+#env-light .env-light-surface .env-light-emoji {
+    font-family: "Noto Color Emoji", sans-serif;
+    font-size: 30px;
+}
+
+#env-noti-center .env-noti-heading { font-size: 18px; font-weight: 600; }
+.env-notice-app, .env-notice-group { font-size: 11px; font-weight: 600; }
+.env-notice-title { font-size: 14px; font-weight: 600; }
+.env-notice-body, .env-notice-time { font-size: 12px; font-weight: 400; }
+#env-session .session-title { font-size: 18px; font-weight: 600; }
+#env-session .session-action label { font-size: 13px; font-weight: 500; }
+#env-session .session-description { font-size: 12px; font-weight: 400; }
+
+/* Controls: 120 ms hover feedback, without geometry or opacity changes.
+ * No transition: all on layout, images, blur or magnification. */
+#env-panel .button, #env-panel .button:hover, #env-panel .button.active,
+#env-panel .env-tray-icon,
+#dropdown-option, #dropdown-option:hover,
+menu > menuitem, menu > menuitem:hover, menu.env-dock-context menuitem,
+#control-center-menu button.cc-tile,
+#control-center-menu .cc-surface button.cc-icon-button,
+#control-center-menu button.cc-text-button,
+#control-center-menu button.cc-device-link,
+#control-center-menu button.cc-device-row,
+#control-center-menu button.cc-tray-row,
+#env-light .env-light-row, #env-light .env-light-tab,
+#env-light .env-light-wallpaper-tile, #env-light .env-light-emoji-tile,
+#env-light .env-light-tool, #env-light .env-light-search,
+#env-session .session-action,
+.env-notice-action, .env-notice-close,
+#env-noti-center .env-noti-group-toggle, #more-info-button {
+    transition: background-color 120ms ease-out, border-color 120ms ease-out, color 120ms ease-out;
+}
+#control-center-menu .cc-tile-icon,
+#env-noti-center .env-noti-focus switch,
+#env-noti-center .env-noti-focus switch slider {
+    transition: background-color 180ms ease-out, color 180ms ease-out;
+}
+
+/* EnvSettings loads this stylesheet as its own last application provider. */
+.settings-window {
+    font-family: "Adwaita Sans", "Noto Sans", sans-serif;
+    font-size: 13px;
+}
+.settings-window label,
+.settings-window entry,
+.settings-window button,
+.settings-window combobox,
+.settings-window spinbutton {
+    font-family: "Adwaita Sans", "Noto Sans", sans-serif;
+    font-size: 13px;
+}
+.settings-window .brand-title { font-size: 20px; font-weight: 600; }
+.settings-window .page-title { font-size: 24px; font-weight: 600; }
+.settings-window .group-title, .settings-window .row-title { font-weight: 600; }
+.settings-window .muted, .settings-window .sidebar-footer { font-size: 12px; }
+.settings-window .settings-nav row,
+.settings-window button,
+.settings-window button:hover {
+    transition: background-color 120ms ease-out, border-color 120ms ease-out, color 120ms ease-out;
+}
+.settings-window switch, .settings-window switch slider {
+    transition: background-color 180ms ease-out, color 180ms ease-out;
+}

@@ -1,0 +1,137 @@
+/* Modified for the independent Rafruwu EnvShell adaptation (2026). See repository NOTICE and CREDITS.md; original notices retained. */
+#notification-window, #env-noti-center {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+.env-toast, #env-noti-center .env-noti-surface {
+    background-color: alpha(#242424, 0.76);
+    border: 1px solid alpha(#fff, 0.18);
+    border-radius: 14px;
+    padding: 11px;
+    color: #f4f4f4;
+}
+.env-history-card {
+    background: alpha(#fff, 0.075);
+    border: 1px solid alpha(#fff, 0.08);
+    border-radius: 11px;
+    padding: 10px;
+    color: #f4f4f4;
+}
+.env-notice-app, .env-notice-group {
+    font-size: 11px;
+    font-weight: 600;
+    color: alpha(#fff, 0.78);
+}
+.env-notice-group {
+    margin-top: 4px;
+}
+.env-notice-time, .env-notice-body {
+    font-size: 12px;
+    color: alpha(#fff, 0.72);
+}
+.env-notice-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #f6f6f6;
+}
+.env-noti-heading {
+    font-size: 16px;
+    font-weight: 600;
+}
+.env-notice-close, .env-notice-action {
+    border: none;
+    box-shadow: none;
+    background: alpha(#fff, 0.085);
+    color: #f4f4f4;
+    border-radius: 7px;
+    padding: 5px 8px;
+    font-size: 12px;
+}
+.env-notice-close {
+    padding: 2px;
+}
+.env-notice-close:hover, .env-notice-action:hover {
+    background: alpha(#fff, 0.17);
+}
+.env-notice-action:disabled {
+    color: alpha(#fff, 0.32);
+}
+#notification-button .env-notification-count {
+    color: #171717;
+    background-color: #e8e8e8;
+    font-size: 10px;
+    font-weight: 600;
+    border-radius: 7px;
+    padding: 0px 4px;
+}
+
+/* v1.4.1: neutral translucent surfaces and compact history controls. */
+.env-toast, #env-noti-center .env-noti-surface {
+    background-color: alpha(#242424, 0.84);
+    border: 1px solid alpha(#fff, 0.16);
+    border-radius: 15px;
+}
+#env-noti-center .env-noti-surface {
+    padding: 13px;
+}
+.env-history-card {
+    background-color: alpha(#fff, 0.07);
+    border-color: alpha(#fff, 0.10);
+    padding: 11px;
+}
+.env-notice-urgent {
+    border-color: alpha(#e7a76c, 0.74);
+}
+.env-noti-heading {
+    font-size: 17px;
+    font-weight: 600;
+}
+.env-notice-close, .env-notice-action, .env-noti-group-toggle {
+    transition: background-color 130ms ease-out;
+}
+#env-noti-center .env-noti-focus {
+    background: alpha(#fff, 0.065);
+    border: 1px solid alpha(#fff, 0.10);
+    border-radius: 11px;
+    padding: 10px;
+}
+#env-noti-center .env-noti-focus switch {
+    background: alpha(#fff, 0.14);
+    border: 1px solid alpha(#fff, 0.12);
+    border-radius: 18px;
+    box-shadow: none;
+}
+#env-noti-center .env-noti-focus switch:checked {
+    background: #7193c5;
+}
+#env-noti-center .env-noti-focus switch slider {
+    background: #f5f5f5;
+    border: none;
+    border-radius: 50%;
+    box-shadow: none;
+}
+#env-noti-center .env-noti-group-head {
+    padding: 2px 3px;
+}
+#env-noti-center .env-noti-group-count {
+    color: alpha(#fff, 0.58);
+    font-size: 11px;
+}
+#env-noti-center .env-noti-group-toggle {
+    border: none;
+    box-shadow: none;
+    background: alpha(#fff, 0.055);
+    color: alpha(#fff, 0.74);
+    border-radius: 8px;
+    font-size: 11px;
+    padding: 5px 9px;
+}
+#env-noti-center .env-noti-group-toggle:hover {
+    background: alpha(#fff, 0.13);
+    color: #fff;
+}
+#env-noti-center .env-noti-empty {
+    padding: 28px 12px;
+    color: alpha(#fff, 0.65);
+}

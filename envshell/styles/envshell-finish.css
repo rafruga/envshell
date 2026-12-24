@@ -1,0 +1,216 @@
+/* EnvShell Frost — final material and interaction layer.
+ * The layout, icons, animation geometry and compositor remain owned by their widgets.
+ * Personal style.css and explicit EnvSettings appearance choices are loaded afterwards. */
+
+#control-center-menu #control-center-widgets.cc-surface,
+#env-light .env-light-surface,
+#env-noti-center .env-noti-surface,
+#env-session .session-surface,
+#about-menu, #envshell-osd, .env-toast {
+    background-image: linear-gradient(to bottom, @es_reflection, transparent 43%, @es_depth);
+    border-color: @es_border;
+    box-shadow: inset 0 1px 0 @es_rim, inset 0 -1px 0 @es_depth;
+}
+#control-center-menu #control-center-widgets.cc-surface,
+#env-light .env-light-surface, #env-session .session-surface,
+#env-noti-center .env-noti-surface, #about-menu {
+    border-radius: 18px;
+}
+.env-toast, #envshell-osd { border-radius: 16px; }
+.env-toast.env-notice-urgent { border-color: @es_warning; }
+#dropdown-options, menu, menu.env-dock-context {
+    background-image: linear-gradient(to bottom, @es_reflection, transparent 46%, @es_depth);
+    border-radius: 13px;
+    border-color: @es_border;
+    box-shadow: inset 0 1px 0 @es_rim;
+}
+#dropdown-option, menu > menuitem, menu.env-dock-context menuitem {
+    border-radius: 8px;
+    color: @es_text;
+}
+#dropdown-option label, menu > menuitem > label, menu.env-dock-context menuitem label {
+    color: @es_text;
+}
+#dropdown-option-keybind { color: @es_secondary; }
+menu > menuitem:disabled > label, menu.env-dock-context menuitem:disabled label {
+    color: @es_muted;
+}
+menu separator, #dropdown-divider { background-color: @es_inner_border; }
+#env-panel {
+    background-image: linear-gradient(to bottom, alpha(#fff,0.028), transparent 64%, @es_depth);
+    border-bottom-color: alpha(#fff,0.09);
+}
+#env-panel .button, #env-panel .env-tray-icon { border-radius: 6px; }
+#env-panel .button:focus, #env-panel .env-tray-icon:focus {
+    box-shadow: inset 0 0 0 1px @es_focus;
+}
+#dock-box {
+    background-image: linear-gradient(to bottom, alpha(#fff,0.077), transparent 50%, @es_depth);
+    box-shadow: inset 0 1px 0 @es_rim, inset 0 -1px 0 @es_depth;
+}
+/* Dock icons and indicator positions are intentionally untouched. */
+
+/* Contained dark glass: backdrop colors remain visible instead of milky grey cards. */
+#control-center-menu .cc-card,
+#control-center-menu .cc-group,
+#control-center-menu calendar.cc-calendar,
+#env-noti-center .env-noti-focus,
+.env-history-card,
+#env-session .session-action,
+#about-options {
+    background-image: none;
+    background-color: @es_recess;
+    border: 1px solid @es_inner_border;
+    border-radius: 12px;
+    box-shadow: inset 0 1px 0 alpha(#fff,0.028);
+}
+#control-center-menu .cc-surface .cc-value,
+#control-center-menu .cc-surface .cc-muted,
+#control-center-menu .cc-surface .cc-device-section,
+#env-light .env-light-description, #env-light .env-light-status,
+#env-light .env-light-section,
+#env-noti-center .env-noti-group-count, .env-notice-time, .env-notice-body,
+#env-session .session-description {
+    color: @es_secondary;
+}
+#control-center-menu .cc-tile-icon {
+    background-color: @es_card;
+    box-shadow: inset 0 1px 0 alpha(#fff,0.06);
+}
+#control-center-menu button.cc-tile.cc-on .cc-tile-icon { background-color: @es_accent; }
+#control-center-menu button.cc-tile.cc-on .cc-tile-icon image { color: #ffffff; }
+
+#env-light .env-light-search {
+    background-color: @es_recess;
+    border-color: @es_inner_border;
+    border-radius: 12px;
+    color: @es_text;
+}
+#env-light .env-light-search:focus {
+    border-color: @es_focus;
+    box-shadow: inset 0 0 0 1px alpha(#fff,0.07);
+}
+#env-light .env-light-search image { color: @es_secondary; }
+#env-light .env-light-tabs {
+    background-color: @es_recess;
+    border-radius: 11px;
+}
+#env-light .env-light-tab { border-radius: 8px; }
+#env-light .env-light-tab.active,
+#env-light .env-light-row:selected,
+#env-light .env-light-wallpaper-tile:selected,
+#env-light .env-light-emoji-tile:selected,
+#control-center-menu button.cc-device-row.cc-device-selected {
+    background-color: @es_selected;
+    border-color: @es_focus;
+}
+#env-light .env-light-wallpaper-tile.current { border-color: @es_focus; }
+#env-light .env-light-wallpaper-tile { border-radius: 10px; }
+#env-light .env-light-preview { border-radius: 7px; }
+#env-light .env-light-emoji-tile { border-radius: 9px; }
+
+/* Newly added MenuButtons and recording controls use the same neutral action
+ * style as the existing controls. Focus is visible without moving any widget. */
+#control-center-menu button.cc-icon-button,
+#control-center-menu button.cc-text-button,
+#control-center-menu button.cc-tray-row,
+#env-light .env-light-tool,
+.env-notice-action, .env-notice-close,
+#env-noti-center .env-noti-group-toggle {
+    border-radius: 8px;
+}
+#control-center-menu button.cc-tile:focus,
+#control-center-menu button.cc-text-button:focus,
+#control-center-menu button.cc-device-row:focus,
+#control-center-menu button.cc-device-link:focus,
+#control-center-menu button.cc-tray-row:focus,
+#control-center-menu button.cc-icon-button:focus,
+#env-light .env-light-tab:focus,
+#env-light .env-light-tool:focus,
+#env-session .session-action:focus,
+.env-notice-close:focus, .env-notice-action:focus,
+#env-noti-center .env-noti-group-toggle:focus {
+    box-shadow: inset 0 0 0 1px @es_focus;
+}
+#control-center-menu button.cc-tile:active,
+#control-center-menu button.cc-icon-button:active,
+#control-center-menu button.cc-text-button:active,
+#control-center-menu button.cc-device-link:active,
+#control-center-menu button.cc-tray-row:active,
+#env-light .env-light-tool:active,
+.env-notice-action:active, .env-notice-close:active,
+.env-notice-close:checked, #env-noti-center .env-noti-group-toggle:active,
+#env-session .session-action:active {
+    background-image: none;
+    background-color: @es_selected;
+}
+#env-session .session-confirm,
+#env-session .session-confirm:hover,
+#env-session .session-confirm:focus,
+#env-session .session-confirm:active {
+    background-color: alpha(#a34e4e,0.82);
+    border-color: alpha(@es_danger,0.42);
+}
+#env-session .session-danger label { color: @es_danger; }
+#env-session .session-confirm label { color: #fff; }
+#control-center-menu .cc-surface scale slider {
+    box-shadow: 0 1px 2px alpha(#000,0.24);
+}
+#control-center-menu .cc-surface scale:focus slider {
+    box-shadow: 0 0 0 2px @es_focus;
+}
+#env-light scrollbar slider, #env-noti-center scrollbar slider {
+    background-color: alpha(#fff,0.26);
+    border-radius: 99px;
+}
+#env-light scrollbar slider:hover, #env-noti-center scrollbar slider:hover {
+    background-color: alpha(#fff,0.42);
+}
+.env-history-card.env-notice-urgent { border-color: @es_warning; }
+
+/* EnvGame: same material and accent as the remaining Control Center. */
+#control-center-menu button.cc-game-entry {
+    background-image: none;
+    padding: 8px 10px;
+    border-radius: 12px;
+}
+#control-center-menu button.cc-game-entry:hover {
+    background-color: @es_hover;
+}
+#control-center-menu .cc-game-icon {
+    color: @es_secondary;
+    padding: 5px;
+    background-color: @es_recess;
+    border-radius: 8px;
+}
+#control-center-menu .cc-game-icon.cc-game-live,
+.envgame-notch-icon {
+    color: @es_accent;
+}
+#control-center-menu .cc-game-icon.cc-game-live {
+    background-color: @es_selected;
+}
+#control-center-menu .cc-game-modes {
+    padding: 3px;
+    background-color: @es_recess;
+    border-radius: 9px;
+}
+#control-center-menu button.cc-game-mode {
+    padding: 6px 3px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    color: @es_text;
+    background-image: none;
+    background-color: transparent;
+    box-shadow: none;
+}
+#control-center-menu button.cc-game-mode:hover { background-color: @es_hover; }
+#control-center-menu button.cc-game-mode.cc-game-selected {
+    background-color: @es_selected;
+    border-color: @es_focus;
+}
+#control-center-menu button.cc-game-entry:focus,
+#control-center-menu button.cc-game-mode:focus {
+    box-shadow: inset 0 0 0 1px @es_focus;
+}
+#control-center-menu button.cc-game-mode:disabled { color: @es_muted; }

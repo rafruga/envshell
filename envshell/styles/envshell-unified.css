@@ -1,0 +1,310 @@
+/* Only the custom shell widgets are targeted. Notch and lockscreen retain their design. */
+#control-center-menu #control-center-widgets.cc-surface,
+#dropdown-options,
+#env-light .env-light-surface,
+#env-session .session-surface,
+#env-noti-center .env-noti-surface,
+.env-toast,
+#about-menu,
+#envshell-osd {
+    background-image: none;
+    background-color: @es_popup;
+    border: 1px solid @es_border;
+    border-radius: 17px;
+    box-shadow: inset 0 1px 0 alpha(#ffffff,0.075);
+    color: @es_text;
+    font-family: "Adwaita Sans", "Noto Sans", sans-serif;
+}
+
+/* Respect transparent space around layer surfaces; never tint the mouse catcher. */
+#control-center-menu, #dropdown-menu, #env-light, #env-session,
+#notification-window, #env-noti-center, #env-dock {
+    background-color: transparent;
+    background-image: none;
+    border: 0;
+    box-shadow: none;
+}
+
+#env-light .env-light-surface, #env-session .session-surface {
+    padding: 17px;
+}
+#env-noti-center .env-noti-surface { padding: 13px; }
+.env-toast { padding: 11px; }
+.env-toast.env-notice-urgent { border-color: alpha(#e7a76c,0.74); }
+
+#env-panel {
+    color: @es_text;
+}
+#env-panel .button:hover, #env-panel .button.active,
+#env-panel .env-tray-icon:hover, #env-panel .env-tray-icon:focus {
+    background-image: none;
+    background-color: @es_hover;
+}
+#env-panel #global-title-button label,
+#env-panel #global-menu-button-view label,
+#env-panel #global-menu-button-window label,
+#env-panel #global-menu-button-help label,
+#env-panel #date-time,
+#dropdown-option label, #dropdown-option-keybind,
+#control-center-menu .cc-surface label,
+#env-light .env-light-surface label,
+#env-session .session-surface label,
+#env-noti-center .env-noti-surface label,
+.env-toast label,
+#about-menu label {
+    font-family: "Adwaita Sans", "Noto Sans", sans-serif;
+}
+#dropdown-option-keybind { color: @es_secondary; }
+#dropdown-divider { border-color: @es_inner_border; }
+#dropdown-option {
+    background-image: none;
+    background-color: transparent;
+    border-radius: 9px;
+    transition: background-color 120ms ease-out;
+}
+#dropdown-option:hover { background-color: @es_hover; color: @es_text; }
+
+#dock-box {
+    background-image: none;
+    background-color: @es_dock;
+    border-color: @es_border;
+    box-shadow: inset 0 1px 0 alpha(#ffffff,0.075);
+}
+#dock-box #dock-seperator { border-color: alpha(#fff,0.18); }
+#dock-box .dock-app-button:drop(active) {
+    box-shadow: inset 0 -2px alpha(@es_accent,0.90);
+}
+menu, menu.env-dock-context {
+    background-image: none;
+    background-color: @es_popup;
+    border: 1px solid @es_border;
+    border-radius: 12px;
+    box-shadow: inset 0 1px 0 alpha(#ffffff,0.075);
+    color: @es_text;
+    padding: 5px;
+}
+menu > menuitem, menu.env-dock-context menuitem {
+    background-image: none;
+    background-color: transparent;
+    border-radius: 8px;
+    color: @es_text;
+    transition: background-color 120ms ease-out;
+}
+menu > menuitem:hover, menu.env-dock-context menuitem:hover {
+    background-color: @es_hover;
+    color: @es_text;
+}
+menu > menuitem:disabled, menu.env-dock-context menuitem:disabled { color: @es_muted; }
+menu separator, menu.env-dock-context separator { background-color: @es_inner_border; }
+tooltip {
+    background-color: alpha(@es_ink,0.94);
+    border: 1px solid @es_border;
+    border-radius: 8px;
+    color: @es_text;
+    padding: 5px 9px;
+}
+
+/* Reuse the same internal surfaces for grouped controls, histories and cards. */
+#control-center-menu .cc-card, #control-center-menu .cc-group,
+#control-center-menu calendar.cc-calendar,
+.env-history-card, #env-noti-center .env-noti-focus,
+#env-light .env-light-tabs, #env-light .env-light-wallpaper-tile,
+#env-session .session-action, #about-options {
+    background-image: none;
+    background-color: @es_card;
+    border: 1px solid @es_inner_border;
+    border-radius: 11px;
+    box-shadow: none;
+    color: @es_text;
+}
+#env-light .env-light-search, #env-light .env-light-tool,
+#env-noti-center .env-noti-group-toggle,
+.env-notice-close, .env-notice-action,
+#control-center-menu button.cc-text-button,
+#control-center-menu button.cc-tray-row {
+    background-image: none;
+    background-color: @es_card;
+    border: 1px solid @es_inner_border;
+    border-radius: 9px;
+    box-shadow: none;
+    color: @es_text;
+}
+#env-light .env-light-search {
+    border-radius: 12px;
+}
+#env-light .env-light-search:focus { border-color: @es_border; }
+#env-light .env-light-row, #env-light .env-light-emoji-tile,
+#control-center-menu button.cc-tile, #control-center-menu button.cc-device-row,
+#control-center-menu button.cc-device-link {
+    transition: background-color 120ms ease-out;
+    border-radius: 9px;
+}
+#control-center-menu button.cc-tile:hover,
+#control-center-menu button.cc-icon-button:hover,
+#control-center-menu button.cc-text-button:hover,
+#control-center-menu button.cc-tray-row:hover,
+#control-center-menu button.cc-device-link:hover,
+#control-center-menu button.cc-device-row:hover,
+#env-light .env-light-tab:hover,
+#env-light .env-light-row:hover,
+#env-light .env-light-wallpaper-tile:hover,
+#env-light .env-light-emoji-tile:hover,
+#env-light .env-light-tool:hover,
+.env-notice-close:hover, .env-notice-action:hover,
+#env-noti-center .env-noti-group-toggle:hover,
+#env-session .session-action:hover, #env-session .session-action:focus {
+    background-color: @es_hover;
+    color: @es_text;
+}
+#control-center-menu button.cc-device-row.cc-device-selected,
+#env-light .env-light-tab.active,
+#env-light .env-light-row:selected,
+#env-light .env-light-wallpaper-tile:selected,
+#env-light .env-light-emoji-tile:selected {
+    background-color: @es_selected;
+    border-color: @es_border;
+    color: @es_text;
+}
+#control-center-menu button.cc-tile.cc-on .cc-tile-icon,
+#control-center-menu calendar.cc-calendar:selected,
+#env-noti-center .env-noti-focus switch:checked,
+#more-info-button {
+    background-image: none;
+    background-color: @es_accent;
+    color: #ffffff;
+}
+#more-info-button:hover { background-color: shade(@es_accent,1.12); }
+#control-center-menu button.cc-device-row .cc-device-check { color: @es_accent_text; }
+#control-center-menu .cc-surface scale trough {
+    background-color: alpha(#ffffff,0.16);
+    border: 0;
+    border-radius: 99px;
+}
+#control-center-menu .cc-surface scale highlight { background-color: alpha(@es_text,0.86); }
+#control-center-menu .cc-surface scale slider { background-color: @es_text; }
+#control-center-menu .cc-surface .cc-muted,
+#env-light .env-light-status, #env-light .env-light-description,
+.env-notice-time, .env-notice-body,
+#env-session .session-description {
+    color: @es_secondary;
+}
+#env-light .env-light-section { color: @es_muted; }
+#env-light .env-light-footer { border-color: @es_inner_border; }
+#env-light scrollbar slider, #env-noti-center scrollbar slider { background-color: alpha(#ffffff,0.26); }
+#env-light .env-light-surface .env-light-emoji { font-family: "Noto Color Emoji", sans-serif; }
+#env-noti-center .env-noti-group-count { color: @es_secondary; }
+#env-session .session-danger, #env-session .session-danger label { color: @es_danger; }
+#env-session .session-confirm {
+    background-color: alpha(#a34e4e,0.65);
+    border-color: alpha(@es_danger,0.30);
+    color: #ffffff;
+}
+#env-session .session-confirm:hover, #env-session .session-confirm:focus {
+    background-color: alpha(#a34e4e,0.88);
+}
+#env-session .session-confirm label { color: #ffffff; }
+
+/* Glass v2.1: frosted neutral surfaces; no geometry or input changes. */
+#control-center-menu #control-center-widgets.cc-surface,
+#dropdown-options,
+#env-light .env-light-surface,
+#env-session .session-surface,
+#env-noti-center .env-noti-surface,
+.env-toast, #about-menu, #envshell-osd {
+    background-image: linear-gradient(to bottom, @es_reflection, transparent 48%, @es_depth);
+    border-color: @es_border;
+    box-shadow: inset 0 1px 0 @es_rim, inset 0 -1px 0 @es_depth;
+}
+.env-toast {
+    background-color: @es_notification;
+}
+.env-toast.env-notice-urgent {
+    border-color: alpha(#e7a76c,0.74);
+}
+#dropdown-options, menu, menu.env-dock-context {
+    background-color: @es_menu;
+    background-image: linear-gradient(to bottom, @es_reflection, transparent 55%, @es_depth);
+    border-color: @es_border;
+    box-shadow: inset 0 1px 0 @es_rim;
+    border-radius: 13px;
+}
+#about-menu { border-top: 1px solid @es_border; }
+
+/* Panel background and its transparency preference remain controlled by EnvPanel. */
+#env-panel {
+    background-image: linear-gradient(to bottom, alpha(#ffffff,0.035), transparent 55%, alpha(#000000,0.04));
+}
+#env-panel .button {
+    color: @es_text;
+}
+#dock-box {
+    background-image: linear-gradient(to bottom, alpha(#ffffff,0.09), transparent 52%, alpha(#000000,0.10));
+    border-color: @es_border;
+    box-shadow: inset 0 1px 0 @es_rim, inset 0 -1px 0 @es_depth;
+}
+#dock-box #dock-seperator {
+    border-color: alpha(#ffffff,0.23);
+}
+
+/* Slightly raised, low-contrast internal tiles. */
+#control-center-menu .cc-card, #control-center-menu .cc-group,
+#control-center-menu calendar.cc-calendar,
+.env-history-card, #env-noti-center .env-noti-focus,
+#env-light .env-light-wallpaper-tile,
+#env-session .session-action, #about-options {
+    border-color: @es_inner_border;
+    box-shadow: inset 0 1px 0 alpha(#ffffff,0.035);
+}
+#env-light .env-light-search {
+    background-color: alpha(#ffffff,0.09);
+    border-color: @es_inner_border;
+}
+#env-light .env-light-search:focus {
+    border-color: alpha(@es_accent_text,0.48);
+}
+#env-light .env-light-tabs { background-color: alpha(#000000,0.13); }
+#env-light .env-light-tab { color: @es_secondary; }
+#env-light .env-light-tab.active,
+#env-light .env-light-row:selected,
+#env-light .env-light-wallpaper-tile:selected,
+#env-light .env-light-emoji-tile:selected {
+    background-color: @es_selected;
+    border-color: @es_border;
+    color: @es_text;
+}
+#env-light .env-light-wallpaper-tile.current {
+    border-color: alpha(@es_accent_text,0.60);
+}
+#env-light .env-light-section,
+#env-light .env-light-description,
+#env-light .env-light-status,
+#env-noti-center .env-noti-empty,
+#env-noti-center .env-noti-group-count,
+.env-notice-time, .env-notice-body {
+    color: @es_secondary;
+}
+#env-light .env-light-row:selected .env-light-row-action,
+#env-light .env-light-row:hover .env-light-row-action {
+    color: @es_secondary;
+}
+#control-center-menu .cc-surface scale trough {
+    background-image: none;
+    background-color: alpha(#ffffff,0.14);
+}
+#control-center-menu .cc-surface scale highlight {
+    background-image: none;
+    background-color: alpha(@es_text,0.88);
+}
+#control-center-menu .cc-surface scale slider {
+    background-image: none;
+    background-color: @es_text;
+    box-shadow: 0 1px 3px alpha(#000000,0.25);
+}
+#control-center-menu button.cc-device-row.cc-device-selected {
+    border-color: alpha(@es_accent_text,0.40);
+}
+tooltip {
+    background-color: @es_ink;
+    background-image: none;
+    border-color: @es_border;
+}

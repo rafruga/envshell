@@ -1,0 +1,22 @@
+
+# EnvShell: archivos locales y generados (consolidation v1.0)
+/.envshell-*-backup*/
+/config/latest_compiled_config.json
+__pycache__/
+*.py[cod]
+/.venv/
+.env
+.env.local
+*.pre-envshell-*
+*.pre-dock-*
+*.pre-panel-*
+*.pre-notch-*
+*.pre-notify-light-*
+*.pre-envlight-*
+*.pre-envsettings-*
+*.pre-ddc-fix-*
+
+# Legacy patch recovery copies (not part of the source release)
+*.py.bak
+*.py.pre-*
+*.py.failed

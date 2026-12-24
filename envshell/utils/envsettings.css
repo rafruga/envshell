@@ -1,0 +1,270 @@
+@import "../styles/envshell-tokens.css";
+
+.settings-window { background-color: #191c22; color: #edf0f4; font-family: "Adwaita Sans", sans-serif; font-size: 13px; }
+.settings-window label { color: #e9edf3; }
+.settings-sidebar { background-color: #14171d; border-right: 1px solid #30353f; padding: 12px; }
+.settings-brand { padding: 10px 6px 18px; }
+.settings-window .brand-title { font-size: 20px; font-weight: 700; }
+.settings-window .muted, .settings-window .sidebar-footer { color: #a2aab7; font-size: 12px; }
+.settings-window .sidebar-footer { padding: 8px; }
+.settings-window .settings-nav { background-color: transparent; }
+.settings-window .settings-nav row { color: #dce2eb; padding: 12px 10px; border-radius: 8px; margin-bottom: 3px; }
+.settings-window .settings-nav row:selected { background-color: #293c49; color: #bbecf2; }
+.settings-window .settings-nav row:selected label { color: #bbecf2; }
+.settings-window .settings-nav row:hover:not(:selected) { background-color: #232831; }
+.settings-page { padding: 24px; }
+.settings-window .page-title { font-size: 24px; font-weight: 700; }
+.settings-window .group-title { color: #c7d2df; font-weight: 600; margin-top: 8px; }
+.settings-card { background-color: #23272f; border: 1px solid #383f4a; border-radius: 12px; }
+.settings-row { padding: 13px 14px; }
+.settings-window .row-title { font-weight: 600; }
+.settings-window .settings-divider { background-color: #373d47; min-height: 1px; margin-left: 14px; margin-right: 14px; }
+.settings-window .monitor-info { padding: 16px; }
+.settings-footer { border-top: 1px solid #343b46; padding: 12px 16px; background-color: #191c22; }
+.settings-window button { border: 1px solid #424b58; border-radius: 8px; background-image: none; background-color: #2c333d; color: #e3e8ef; padding: 7px 12px; box-shadow: none; }
+.settings-window button:hover { background-color: #38434f; }
+.settings-window button:disabled { opacity: 0.45; }
+.settings-window button.primary { background-color: #86ced8; color: #14252e; border-color: #86ced8; font-weight: 600; }
+.settings-window button.primary label { color: #14252e; }
+.settings-window switch { background-color: #3d4551; border: 0; border-radius: 20px; }
+.settings-window switch:checked { background-color: #619fad; }
+.settings-window switch slider { background-color: #eef4f8; border: 0; box-shadow: none; border-radius: 20px; }
+.settings-window spinbutton, .settings-window combobox { color: #e9edf3; }
+
+/* Same neutral glass tokens as the layer-shell surfaces. */
+.settings-window { background-color: @es_popup; color: @es_text; font-family: "Adwaita Sans", "Noto Sans", sans-serif; }
+.settings-window.opaque { background-color: @es_ink; }
+.settings-window label { color: @es_text; }
+.settings-window .settings-sidebar {
+    background-color: alpha(#000,0.14);
+    border-right: 1px solid @es_inner_border;
+}
+.settings-window .settings-body, .settings-window .settings-page,
+.settings-window scrolledwindow, .settings-window viewport,
+.settings-window .settings-nav { background-color: transparent; }
+.settings-window .muted, .settings-window .sidebar-footer,
+.settings-window .group-title { color: @es_secondary; }
+.settings-window .settings-nav row { color: @es_text; border-radius: 9px; }
+.settings-window .settings-nav row:selected { background-color: @es_selected; color: @es_text; }
+.settings-window .settings-nav row:selected label { color: @es_text; }
+.settings-window .settings-nav row:hover:not(:selected) { background-color: @es_hover; }
+.settings-window .settings-card {
+    background-color: @es_card;
+    border: 1px solid @es_inner_border;
+    border-radius: 11px;
+}
+.settings-window .settings-divider { background-color: @es_inner_border; }
+.settings-window .settings-footer { border-top: 1px solid @es_inner_border; background-color: alpha(#000,0.08); }
+.settings-window button {
+    background-image: none;
+    background-color: @es_card;
+    border: 1px solid @es_inner_border;
+    border-radius: 9px;
+    color: @es_text;
+    box-shadow: none;
+    transition: background-color 120ms ease-out;
+}
+.settings-window button:hover { background-color: @es_hover; }
+.settings-window button.primary {
+    background-color: @es_accent;
+    color: #ffffff;
+    border-color: alpha(#fff,0.17);
+}
+.settings-window button.primary label { color: #ffffff; }
+.settings-window button.primary:hover { background-color: shade(@es_accent,1.12); }
+.settings-window switch { background-color: alpha(#ffffff,0.15); border: 1px solid @es_inner_border; }
+.settings-window switch:checked { background-color: @es_accent; }
+.settings-window switch slider { background-color: @es_text; }
+.settings-window spinbutton, .settings-window combobox { color: @es_text; }
+.settings-window spinbutton {
+    background-image: none;
+    background-color: @es_card;
+    border: 1px solid @es_inner_border;
+    border-radius: 9px;
+}
+.settings-window spinbutton entry { color: @es_text; background-color: transparent; }
+
+/* Glass v2.1: same material for the settings window. */
+.settings-window {
+    background-color: @es_settings;
+    background-image: linear-gradient(to bottom, @es_reflection, transparent 44%, @es_depth);
+}
+.settings-window.opaque {
+    background-color: @es_ink;
+    background-image: none;
+}
+.settings-window .settings-sidebar {
+    background-color: alpha(#000000,0.12);
+    border-right-color: @es_inner_border;
+}
+.settings-window .settings-card {
+    box-shadow: inset 0 1px 0 alpha(#ffffff,0.035);
+}
+.settings-window .settings-footer {
+    background-color: alpha(#000000,0.10);
+}
+.settings-window .settings-nav row:selected {
+    background-color: @es_selected;
+}
+.settings-window .settings-nav row:selected label {
+    color: @es_text;
+}
+
+/* Frost — EnvSettings uses the exact same tokens as Panel and Dock. */
+.settings-window .settings-sidebar {
+    background-color: @es_recess;
+}
+.settings-window .settings-nav row {
+    padding: 9px 10px;
+    margin-bottom: 2px;
+}
+.settings-window .settings-nav row:focus {
+    box-shadow: inset 0 0 0 1px @es_focus;
+}
+.settings-window .settings-card {
+    background-image: none;
+    background-color: @es_recess;
+    border-color: @es_inner_border;
+    border-radius: 12px;
+}
+.settings-window .settings-divider { background-color: @es_inner_border; }
+.settings-window .settings-footer { background-color: @es_recess; }
+.settings-window .group-title, .settings-window .muted, .settings-window .sidebar-footer {
+    color: @es_secondary;
+}
+.settings-window entry,
+.settings-window spinbutton,
+.settings-window combobox button,
+.settings-window filechooserbutton button,
+.settings-window textview,
+.settings-window textview text {
+    background-image: none;
+    background-color: @es_recess;
+    color: @es_text;
+    border-color: @es_inner_border;
+    border-radius: 8px;
+    box-shadow: none;
+}
+.settings-window entry {
+    border: 1px solid @es_inner_border;
+    padding: 5px 8px;
+}
+.settings-window spinbutton entry {
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+}
+.settings-window spinbutton button {
+    background-image: none;
+    background-color: transparent;
+    border-radius: 6px;
+    border-color: transparent;
+    padding: 4px 7px;
+}
+.settings-window spinbutton button:hover { background-color: @es_hover; }
+.settings-window textview text {
+    background-color: transparent;
+    border-radius: 0;
+}
+.settings-window textview {
+    border: 1px solid @es_inner_border;
+    padding: 5px;
+}
+.settings-window entry selection, .settings-window textview text selection {
+    background-color: @es_accent;
+    color: #fff;
+}
+.settings-window entry:focus, .settings-window spinbutton:focus,
+.settings-window textview:focus, .settings-window combobox button:focus,
+.settings-window button:focus, .settings-window switch:focus {
+    border-color: @es_focus;
+    box-shadow: inset 0 0 0 1px @es_focus;
+}
+.settings-window button:active { background-color: @es_selected; }
+.settings-window button.primary:active { background-color: shade(@es_accent,0.94); }
+.settings-window button.suggested-action,
+.settings-window button.suggested-action:hover,
+.settings-window button.suggested-action:active {
+    background-color: @es_accent;
+    color: #fff;
+    border-color: @es_focus;
+}
+.settings-window .suggested-action label { color: #fff; }
+.settings-window checkbutton check,
+.settings-window radiobutton radio {
+    background-image: none;
+    background-color: @es_recess;
+    border: 1px solid @es_border;
+    color: #fff;
+    box-shadow: none;
+}
+.settings-window checkbutton check:checked,
+.settings-window radiobutton radio:checked {
+    background-color: @es_accent;
+    border-color: @es_accent;
+}
+.settings-window scrollbar slider {
+    background-image: none;
+    background-color: alpha(#fff,0.26);
+    border-radius: 99px;
+}
+.settings-window scrollbar slider:hover { background-color: alpha(#fff,0.42); }
+/* Menus are separate GTK popup surfaces, not descendants of the main window. */
+menu {
+    background-color: @es_menu;
+    background-image: linear-gradient(to bottom, @es_reflection, transparent 46%, @es_depth);
+    border: 1px solid @es_border;
+    border-radius: 13px;
+    box-shadow: inset 0 1px 0 @es_rim;
+    color: @es_text;
+    padding: 5px;
+}
+menu > menuitem {
+    background-image: none;
+    background-color: transparent;
+    color: @es_text;
+    border-radius: 8px;
+    padding: 6px 9px;
+}
+menu > menuitem > label { color: @es_text; }
+menu > menuitem:hover { background-color: @es_hover; }
+menu > menuitem:disabled > label { color: @es_muted; }
+menu separator { background-color: @es_inner_border; }
+.settings-window.opaque {
+    background-color: @es_ink;
+    background-image: none;
+}
+
+/* EnvGame / benchmarks */
+.settings-window .envgame-status-icon {
+    color: @es_secondary;
+    background-color: @es_recess;
+    border: 1px solid @es_inner_border;
+    border-radius: 11px;
+    padding: 9px;
+}
+.settings-window .envgame-status-icon.envgame-live {
+    color: @es_accent;
+    background-color: @es_selected;
+}
+.settings-window .envgame-modes {
+    border-radius: 10px;
+    padding: 3px;
+    background-color: @es_recess;
+}
+.settings-window .envgame-modes button { border-radius: 7px; }
+.settings-window .envgame-metric {
+    color: @es_text;
+    padding: 4px 6px;
+    border-radius: 6px;
+    background-color: @es_recess;
+}
+.settings-window .envgame-metric-key { color: @es_secondary; }
+.settings-window .envgame-metric-main { font-weight: 600; }
+.settings-window .envgame-graph {
+    background-color: @es_recess;
+    border: 1px solid @es_inner_border;
+    border-radius: 10px;
+    padding: 8px;
+}
+.settings-window .envgame-command { font-family: monospace; }

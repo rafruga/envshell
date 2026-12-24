@@ -1,0 +1,61 @@
+-- EnvShell 1.0: example only. Merge manually; avoid equivalent binds/rules.
+-- For CachyOS Lua configurations, merge desired bindings into config/binds.lua
+-- and rules into config/decorations.lua. Keep your mainMod and monitor config.
+local mainMod = "SUPER"
+hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd("busctl --user call org.envshell.Launcher /org/envshell/Launcher org.envshell.Launcher Toggle"))
+hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("busctl --user --timeout=3s call org.envshell.Panel /org/envshell/Panel org.envshell.Panel ToggleControlCenter"))
+hl.bind(mainMod .. " + A", hl.dsp.exec_cmd("busctl --user --timeout=3s call org.envshell.Panel /org/envshell/Panel org.envshell.Panel ToggleNotifications"))
+hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("busctl --user --timeout=3s call org.envshell.Panel /org/envshell/Panel org.envshell.Panel ToggleClipboard"))
+hl.bind(mainMod .. " + period", hl.dsp.exec_cmd("busctl --user --timeout=3s call org.envshell.Panel /org/envshell/Panel org.envshell.Panel ToggleEmojis"))
+hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd("busctl --user --timeout=3s call org.envshell.Panel /org/envshell/Panel org.envshell.Panel ToggleWallpapers"))
+hl.bind("Print", hl.dsp.exec_cmd("busctl --user --timeout=3s call org.envshell.Panel /org/envshell/Panel org.envshell.Panel ScreenshotRegion"))
+hl.bind(mainMod .. " + Print", hl.dsp.exec_cmd("busctl --user --timeout=3s call org.envshell.Panel /org/envshell/Panel org.envshell.Panel ScreenshotFullscreen"))
+hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd("busctl --user --timeout=3s call org.envshell.Panel /org/envshell/Panel org.envshell.Panel ToggleRecording"))
+hl.bind(mainMod .. " + ALT + C", hl.dsp.exec_cmd("busctl --user --timeout=3s call org.envshell.Panel /org/envshell/Panel org.envshell.Panel ToggleSession"))
+hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("busctl --user --timeout=3s call org.envshell.Panel /org/envshell/Panel org.envshell.Panel MediaPlayPause"), { locked = true })
+hl.bind("XF86AudioNext", hl.dsp.exec_cmd("busctl --user --timeout=3s call org.envshell.Panel /org/envshell/Panel org.envshell.Panel MediaNext"), { locked = true })
+hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("busctl --user --timeout=3s call org.envshell.Panel /org/envshell/Panel org.envshell.Panel MediaPrevious"), { locked = true })
+hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("busctl --user --timeout=3s call org.envshell.Panel /org/envshell/Panel org.envshell.Panel BrightnessUp"), { locked = true, repeating = true })
+hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("busctl --user --timeout=3s call org.envshell.Panel /org/envshell/Panel org.envshell.Panel BrightnessDown"), { locked = true, repeating = true })
+-- Adapt these two paths to the installed source and interpreter before uncommenting.
+-- hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd("/path/.venv/bin/python /path/envshell/utils/envsettings.py"))
+-- hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("/path/.venv/bin/python /path/envshell/utils/session_actions.py lock"))
+
+-- EnvSpace requires a compatible Hymission plugin already loaded.
+local envspace_configured = false
+local function envspace_native(action, args)
+    local ok = pcall(function()
+        local handler = hl.plugin.hymission[action]
+        if not handler then error("Hymission unavailable") end
+        if not envspace_configured then
+            hl.config({ plugin = { hymission = {
+                layout_engine = "natural", workspace_strip_anchor = "top",
+                selected_expand_scale = 1.0, hover_expand_scale = 1.0,
+                overview_focus_follows_mouse = 0, show_focus_indicator = 1,
+                focus_selected_color = "rgba(ffffffdc)",
+                toggle_switch_mode = 1, switch_toggle_auto_next = 1,
+                switch_release_key = "Super_L",
+            } } })
+            envspace_configured = true
+        end
+        handler(args)
+    end)
+    if not ok then envspace_configured = false end
+end
+hl.bind(mainMod .. " + Tab", function() envspace_native("toggle", "forceall") end)
+hl.bind(mainMod .. " + SHIFT + Tab", function() envspace_native("toggle", "forceall,reverse") end)
+hl.bind(mainMod .. " + G", function() envspace_native("open", "onlycurrentworkspace") end)
+
+-- Frost reference; not installed automatically.
+hl.config({ decoration = { blur = { enabled = true, size = 8, passes = 3,
+    brightness = 1.12, contrast = 0.95, vibrancy = 0.22, noise = 0.018 } } })
+for _, namespace in ipairs({
+    "envshell-panel", "envshell-dock", "envshell-control-center",
+    "envshell-notifications", "envshell-notification-center",
+    "envshell-launcher", "envshell-dropdown", "envshell-session",
+}) do
+    hl.layer_rule({ name = namespace .. "-frost",
+        match = { namespace = "^" .. namespace .. "$" },
+        blur = true, ignore_alpha = 0.12, xray = false })
+end
+-- Do not blur envshell-mousecatch or generic fullscreen envshell layers.

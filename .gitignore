@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
+__pypackages__/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Nix
+result/
+result/*
+#shell.nix
+
+# Config
+envshell/config/latest_compiled_config.json
+.template.md
+# Local EnvShell configuration and generated files
+/.venv/
+__pycache__/
+*.py[cod]
+/envshell/config/latest_compiled_config.json
+.env
+.env.*
+*.bak

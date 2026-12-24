@@ -1,0 +1,99 @@
+/* Modified for the independent Rafruwu EnvShell adaptation (2026). See repository NOTICE and CREDITS.md; original notices retained. */
+menu {
+	background-color: #222;
+	box-shadow: none;
+	border: 1px solid #555;
+	border-radius: .75rem;
+	padding: .5rem;
+}
+
+#dropdown-options {
+	background-color: #222;
+	box-shadow: none;
+	border: 1px solid #555;
+	border-radius: .75rem;
+	padding: .5rem;
+	min-width: 200px;
+}
+
+tooltip {
+    background-color: #222;
+    border: 1px solid #555;
+    border-radius: 5px;
+    padding: 10px;
+    color: #fff;
+}
+
+#envshell-osd {
+	opacity: 1;
+	margin: 5px;
+	background-color: #222;
+	border: .5px solid #555;
+	box-shadow: none;
+	border-radius: 12px;
+	padding: 1rem;
+	transition: opactiy 250ms ease-in-out;
+}
+
+#dock-box {
+    padding: 10px;
+	background-color: #222;
+	box-shadow: none;
+	border: .5px solid #555;
+	border-radius: 19.2px;
+}
+
+#notification {
+    padding: 0.8rem;
+	background-color: #222;
+	border: 1px solid #555;
+	box-shadow: none;
+    border-radius: 1.2rem;
+}
+
+#control-center-widgets {
+	background-color: #222;
+	box-shadow: none;
+	border: 1px solid #555;
+	border-radius: 1.25rem;
+	padding: .5rem;
+}
+
+.menu {
+	margin: 5px;
+	background-color: #222;
+	border: .5px solid #555;
+	box-shadow: none;
+	border-radius: 12px;
+	padding: 1rem;
+}
+
+#about-menu {
+	background-color: #222;
+	box-shadow: none;
+	border: 1px solid #333;
+	border-top: none;
+	border-radius: 1.25rem;
+	padding: 2rem;
+}
+/* Opaque fallback when General.transparency is disabled. */
+#control-center-menu #control-center-widgets.cc-surface,
+#dropdown-options, #env-light .env-light-surface,
+#env-session .session-surface, #env-noti-center .env-noti-surface,
+.env-toast, #about-menu, #envshell-osd,
+#dock-box, menu, menu.env-dock-context {
+    background-color: #202124;
+    box-shadow: none;
+    border-color: #45474c;
+}
+
+/* Disable the glass sheen together with transparency. */
+#control-center-menu #control-center-widgets.cc-surface,
+#dropdown-options, #env-light .env-light-surface,
+#env-session .session-surface, #env-noti-center .env-noti-surface,
+.env-toast, #about-menu, #envshell-osd,
+#dock-box, menu, menu.env-dock-context, #env-panel {
+    background-image: none;
+    box-shadow: none;
+}
+#env-panel { background-color: #222222; }
